@@ -80,7 +80,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--upload", action="store_true", help="upload to YouTube (default: only make the episode)")
     p.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
-    p.add_argument("--max-per-week", type=int, default=3, help="stop if this many episodes were made in the last 7 days")
+    p.add_argument("--max-per-week", type=int, default=14, help="stop if this many episodes were made in the last 7 days")
     p.add_argument("--keep", type=int, default=3, help="keep the video files of this many uploaded episodes")
     p.add_argument("--minutes", type=int, help="fixed length instead of 30, 45 or 60")
     p.add_argument("--out", default="output")
